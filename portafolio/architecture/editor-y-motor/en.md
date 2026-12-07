@@ -1,9 +1,10 @@
 ---
+id: V0HEo69OiXq3EIXExnxm
 title: Compiled editor and earlier engine
 excerpt: How the graphical editor that compiles today is organized, what the simulation engine in legacy/ contains and how the two are meant to be joined.
 status: draft
 order: 1
-tags: [architecture, rust, egui]
+tags: [arquitectura, rust, egui]
 ---
 
 ## Two parts in the repository

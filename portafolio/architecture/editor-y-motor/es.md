@@ -1,4 +1,5 @@
 ---
+id: V0HEo69OiXq3EIXExnxm
 title: Editor compilado y motor anterior
 excerpt: Cómo se organiza el editor gráfico que hoy se compila, qué contiene el motor de simulación en legacy/ y cómo se pretende unirlos.
 status: draft

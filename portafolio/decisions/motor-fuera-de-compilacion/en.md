@@ -1,9 +1,10 @@
 ---
+id: 3SX6bNIz8Y4rDPAdtu0v
 title: Keep the earlier engine outside the build
 excerpt: The simulation engine was moved to legacy/ to work on the editor first and reintegrate it later.
 status: draft
 order: 2
-tags: [decision, organization, rust]
+tags: [decisión, organización, rust]
 ---
 
 ## Context

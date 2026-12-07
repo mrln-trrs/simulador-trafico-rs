@@ -1,4 +1,5 @@
 ---
+id: fhNcp2uzZVq6UfkdaRZY
 title: Traffic Simulator — graphical road-network editor in Rust
 excerpt: Urban traffic simulator in Rust with a graphical road-network editor built on egui; the tick-based simulation engine is written but not yet integrated into the editor.
 status: draft

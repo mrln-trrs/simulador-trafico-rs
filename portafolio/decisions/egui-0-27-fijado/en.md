@@ -1,9 +1,10 @@
 ---
+id: Pz5GaKyzIiLivid0dWm1
 title: Keep egui 0.27 because of egui-multiwin
 excerpt: The settings window depends on egui-multiwin, which forces the project to stay on egui 0.27.
 status: draft
 order: 1
-tags: [decision, dependencies, egui]
+tags: [decisión, dependencias, egui]
 ---
 
 ## Context

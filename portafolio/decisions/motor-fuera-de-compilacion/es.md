@@ -1,4 +1,5 @@
 ---
+id: 3SX6bNIz8Y4rDPAdtu0v
 title: Conservar el motor anterior fuera de la compilación
 excerpt: El motor de simulación se movió a legacy/ para trabajar primero el editor y reintegrarlo después.
 status: draft

@@ -1,4 +1,5 @@
 ---
+id: Pz5GaKyzIiLivid0dWm1
 title: Mantener egui 0.27 por egui-multiwin
 excerpt: La ventana de configuración depende de egui-multiwin, que obliga a quedarse en egui 0.27.
 status: draft

@@ -1,4 +1,5 @@
 ---
+id: fhNcp2uzZVq6UfkdaRZY
 title: Simulador de Tráfico — editor gráfico de redes viales en Rust
 excerpt: Simulador de tráfico urbano en Rust con un editor gráfico de redes viales sobre egui; el motor de simulación por ticks está escrito, pero aún no se integra al editor.
 status: draft
